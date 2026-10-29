@@ -1,0 +1,80 @@
+Job 54541 sur starfighter-slurm-node-01-1
+Tue Nov 10 13:35:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:06:10.0 Off |                    0 |
+| N/A   34C    P8             16W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Nombre de chansons (Train) : 214122
+Nombre de chansons (Val)   : 2162
+
+--- Exemple de partition (Train[0]) ---
+X:1
+L:1/8
+M:4/4
+K:Emin
+|: E2 EF E2 EF | DEFG AFDF | E2 EF E2 B2 |1 efe^d e2 e2 :|2 efe^d e3 B |: e2 ef g2 fe | 
+ defg afdf |1 e2 ef g2 fe | efe^d e3 B :|2 g2 bg f2 af | efe^d e2 e2 ||
+Taille du vocabulaire : 95 caractères uniques
+Longueur moyenne : 290.1 | Longueur max : 2968
+Epoch 01 | Train Loss: 0.7807 | Val Loss: 0.5876 | Val Acc: 0.8095 | Avg GradNorm: 0.348
+Epoch 02 | Train Loss: 0.5553 | Val Loss: 0.5387 | Val Acc: 0.8235 | Avg GradNorm: 0.077
+Epoch 03 | Train Loss: 0.5206 | Val Loss: 0.5177 | Val Acc: 0.8300 | Avg GradNorm: 0.071
+Epoch 04 | Train Loss: 0.5007 | Val Loss: 0.5060 | Val Acc: 0.8355 | Avg GradNorm: 0.063
+Epoch 05 | Train Loss: 0.4916 | Val Loss: 0.4989 | Val Acc: 0.8364 | Avg GradNorm: 0.064
+Epoch 06 | Train Loss: 0.4858 | Val Loss: 0.5285 | Val Acc: 0.8279 | Avg GradNorm: 0.063
+Epoch 07 | Train Loss: 0.4903 | Val Loss: 0.4958 | Val Acc: 0.8385 | Avg GradNorm: 0.057
+Epoch 08 | Train Loss: 0.4902 | Val Loss: 0.5348 | Val Acc: 0.8265 | Avg GradNorm: 0.064
+Epoch 09 | Train Loss: 0.5153 | Val Loss: 0.5244 | Val Acc: 0.8294 | Avg GradNorm: 0.064
+Epoch 10 | Train Loss: 0.5047 | Val Loss: 0.5150 | Val Acc: 0.8322 | Avg GradNorm: 0.061
+Epoch 11 | Train Loss: 0.4911 | Val Loss: 0.5157 | Val Acc: 0.8323 | Avg GradNorm: 0.059
+Epoch 12 | Train Loss: 0.4816 | Val Loss: 0.4960 | Val Acc: 0.8378 | Avg GradNorm: 0.056
+Early stopping déclenché à l'époque 12.
+
+--- Température 0.2 ---
+X:1
+T:Irish Reel
+M:4/4
+L:1/8
+K:D
+|:"^Strathspey." vD2 (FA) d2 (ef) | (gf)(ed) (cd) e2 | 
+ (dc)(BA) (GF)(ED) | (DF)(AF) (ED)(DE) | (FA)(FA) (BG)(FE) | D2 (FA) d2 (cd) | (ef)(ge) (dc)(BA) | 
+ (Bc)(dB) (AF)(ED) | (DF)(AF) (DF)(AF) | (DF)(AF) (DF)(AF) | (BG)(BG) (FA)(FA) | (dc)(BA) (BG) G2 | 
+ (FA)(dF) (AF)(DF) | (AF)(DF) (ED) (FG) | A
+
+--- Température 0.8 ---
+X:1
+T:Irish Reel
+M:4/4
+L:1/8
+K:D
+ A3/2 F/ A3/2 F3/2 | G3/2 F/ E2 B,2 | A,3/2 B,/ A,2 d2 | 
+ e2 e2 e2 f2 | g2 f2 e2 d2 | B3/2 c/ d3/2 e/ d2 :: z d | e3 f e2 d2 | e2 B2 B3 c | 
+ d2 B2 c2 d2 | e3 d c2 B2 | g2 f2 e2 A2 | d2 B2 B2 F2 | B2 d2 B2 A2 | G2 F2 E2 D2 | 
+ E2 F2 G2 F2 | E2 F2 D4 :|                                               
+
+--- Température 2.0 ---
+X:1
+T:Irish Reel
+M:4/4
+L:1/8
+K:D
+|: D2d^c d2 D>G | Agaf efdF |1,2 C>"A"CF"Eb" EG"^#b..b\*TA" AG ::
+g3"Fm a!xjDEr,bB x[GEe1:2S]:[aIn-Q:2!2eruwcta!13]2|q3umbeV\a3e
+\"MRC-LavetuokrfC2B]/Ls9O" B4"F$" D8 |] 
+"B/DE" F5 AB"A/CE"FAqFB22E c3 |"Bbmoddo F" BBdim e2#a"Bb" bab2b2 BA(cB) d4(u | 
+ d/e/e/A/cg8) d{e}{gec(dA}B/c/d/ |{f} B3)(e{g}f>a)
