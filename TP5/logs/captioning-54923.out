@@ -1,0 +1,69 @@
+Job 54923 sur starfighter-slurm-node-02-1
+Sat Nov 14 14:02:20 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:06:10.0 Off |                    0 |
+| N/A   34C    P8             16W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Computing vocabulary...
+Number of words: 23461
+Vocabulary size: 20226
+Epoch 1
+Prediction : two men are sitting in in the in with men in in man in other man in on be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 2
+Prediction : two men are sitting in in the pool with men are in man in other man in are be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 3
+Prediction : two men are standing equipment in the pool with whom in in man in other man is have be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 4
+Prediction : two men are sitting underwater in front pool with whom one in man in other is is are be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 5
+Prediction : two scuba are sitting underwater underwater the pool with whom one in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 6
+Prediction : two scuba in sitting underwater underwater the pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 7
+Prediction : two scuba in sitting underwater underwater the pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 8
+Prediction : two scuba are sitting underwater underwater the pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 9
+Prediction : two scuba are sitting underwater underwater the pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 10
+Prediction : two scuba in sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 11
+Prediction : two scuba are sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 12
+Prediction : two scuba are sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 13
+Prediction : two scuba are sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 14
+Prediction : two scuba are sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
+Epoch 15
+Prediction : two scuba are sitting underwater underwater scuba pool with whom in in man in other is is can be
+Target     : four people are scuba diving in swimming pool two girls one bald man the third person you can only
