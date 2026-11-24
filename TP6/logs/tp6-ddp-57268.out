@@ -1,0 +1,32 @@
+Job 57268 sur starfighter-slurm-node-06-1 ; GPU : 0 ; CPU : 8
+Nœuds : starfighter-slurm-node-06-1 starfighter-slurm-node-07-1 ; rendez-vous sur starfighter-slurm-node-06-1
+all-reduce de 102 Mo sur 2 processus : 880.2 ms ; débit algorithmique 0.12 Go/s ; débit par lien 0.12 Go/s
+[rang 0/2] starfighter-slurm-node-06-1 : NVIDIA L4
+[rang 1/2] starfighter-slurm-node-07-1 : NVIDIA L4
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/IB : No device found.
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/IB : Using [RO]; OOB ens18:10.91.152.166<0>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/Socket : Using [0]ens18:10.91.152.166<0>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Using network Socket
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/IB : No device found.
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/IB : Using [RO]; OOB ens18:10.91.152.167<0>
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/Socket : Using [0]ens18:10.91.152.167<0>
+NCCL version 2.28.9+cuda12.9
+tag=l4-x1 | materiel=NVIDIA L4 | processus=1 | noeuds=1 | backend=nccl | precision=bf16 | bf16_hook=False | donnees=synthetic | accumulation=1 | batch_par_processus=64 | batch_effectif=64 | pas_ms=138.4 | img_s=462.4
+NCCL version 2.28.9+cuda12.9
+tag=l4-x2 | materiel=NVIDIA L4 | processus=2 | noeuds=2 | backend=nccl | precision=bf16 | bf16_hook=False | donnees=synthetic | accumulation=1 | batch_par_processus=64 | batch_effectif=128 | pas_ms=865.8 | img_s=147.8
+NCCL version 2.28.9+cuda12.9
+tag=l4-x2-bf16hook | materiel=NVIDIA L4 | processus=2 | noeuds=2 | backend=nccl | precision=bf16 | bf16_hook=True | donnees=synthetic | accumulation=1 | batch_par_processus=64 | batch_effectif=128 | pas_ms=463.1 | img_s=276.4
+NCCL version 2.28.9+cuda12.9
+tag=l4-x1-accum8 | materiel=NVIDIA L4 | processus=1 | noeuds=1 | backend=nccl | precision=bf16 | bf16_hook=False | donnees=synthetic | accumulation=8 | batch_par_processus=64 | batch_effectif=512 | pas_ms=1050.0 | img_s=487.6
+NCCL version 2.28.9+cuda12.9
+tag=l4-x2-accum8-bf16hook | materiel=NVIDIA L4 | processus=2 | noeuds=2 | backend=nccl | precision=bf16 | bf16_hook=True | donnees=synthetic | accumulation=8 | batch_par_processus=64 | batch_effectif=1024 | pas_ms=1372.0 | img_s=746.4

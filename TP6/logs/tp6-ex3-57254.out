@@ -1,0 +1,27 @@
+Job 57254 sur arcadia-slurm-node-2 ; GPU : 0 ; CPU : 4
+tag=fp32-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=730.4 | img_s_min=727.2 | img_s_max=736.7 | pic_memoire_go=5.93 | compilation_s=nan | epoque_s=nan
+tag=tf32-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=tf32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=1661.4 | img_s_min=1648.0 | img_s_max=1685.2 | pic_memoire_go=5.92 | compilation_s=nan | epoque_s=nan
+tag=bf16-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=1983.3 | img_s_min=1983.0 | img_s_max=1983.9 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=3397.9 | img_s_min=3289.5 | img_s_max=3408.1 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+In file included from /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/include/python3.10/Python.h:8,
+                 from /tmp/tmpt_m903iq/cuda_utils.c:7:
+/mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/include/python3.10/pyconfig.h:1643:9: warning: ‘_POSIX_C_SOURCE’ redefined
+ 1643 | #define _POSIX_C_SOURCE 200809L
+      |         ^~~~~~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/bits/libc-header-start.h:33,
+                 from /usr/include/stdlib.h:26,
+                 from /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/triton/backends/nvidia/include/cuda.h:56,
+                 from /tmp/tmpt_m903iq/cuda_utils.c:1:
+/usr/include/features.h:319:10: note: this is the location of the previous definition
+  319 | # define _POSIX_C_SOURCE        202405L
+      |          ^~~~~~~~~~~~~~~
+tag=bf16-cl-compile-synthetic | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=4251.3 | img_s_min=4008.0 | img_s_max=4293.8 | pic_memoire_go=3.18 | compilation_s=34.3 | epoque_s=nan
+tag=bf16-cl-raw-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=raw | workers=1 | pin_memory=True | batch=64 | img_s=317.6 | img_s_min=303.7 | img_s_max=334.0 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-raw-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=raw | workers=1 | pin_memory=True | batch=64 | img_s=323.1 | img_s_min=299.7 | img_s_max=335.7 | pic_memoire_go=3.19 | compilation_s=3.4 | epoque_s=nan
+tag=bf16-cl-raw-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=2962.4 | img_s_min=1872.9 | img_s_max=3263.6 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-raw-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=2033.5 | img_s_min=1737.0 | img_s_max=2708.2 | pic_memoire_go=3.19 | compilation_s=4.3 | epoque_s=nan
+tag=bf16-cl-small-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=small | workers=1 | pin_memory=True | batch=64 | img_s=489.7 | img_s_min=483.2 | img_s_max=492.4 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-small-w1 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=small | workers=1 | pin_memory=True | batch=64 | img_s=491.0 | img_s_min=490.1 | img_s_max=497.4 | pic_memoire_go=3.19 | compilation_s=4.2 | epoque_s=nan
+tag=bf16-cl-small-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=False | donnees=small | workers=3 | pin_memory=True | batch=64 | img_s=2051.1 | img_s_min=2002.2 | img_s_max=3241.2 | pic_memoire_go=3.29 | compilation_s=nan | epoque_s=nan
+tag=bf16-cl-compile-small-w3 | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=bf16 | channels_last=True | compile=True | donnees=small | workers=3 | pin_memory=True | batch=64 | img_s=4225.3 | img_s_min=2304.2 | img_s_max=4244.3 | pic_memoire_go=3.19 | compilation_s=3.5 | epoque_s=nan
+[maxbatch-bf16] batch maximal (bf16) : 2200

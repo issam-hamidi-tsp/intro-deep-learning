@@ -1,0 +1,14 @@
+Job 57285 sur arcadia-slurm-node-2 ; GPU : 0 ; CPU : 4
+tag=calib200 | variante=fp32-eager | threads=4 | calibration= | taille_mo=94.3 | latence_ms=55.76 | premier_appel_s=0.1 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=500
+tag=calib200 | variante=fp32 | threads=4 | calibration= | taille_mo=94.3 | latence_ms=42.58 | premier_appel_s=44.1 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=500
+tag=calib200 | variante=bf16 | threads=4 | calibration= | taille_mo=47.2 | latence_ms=17.17 | premier_appel_s=7.9 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0232 | n_val=500
+/mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/_inductor/mkldnn_lowerings.py:764: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(w_zp_tensor, dtype=torch.int32), name=w_zp.get_name()
+tag=calib200 | variante=int8 | threads=4 | calibration=200 | taille_mo=23.9 | latence_ms=10.23 | premier_appel_s=5.2 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0905 | n_val=500
+/mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/_inductor/mkldnn_lowerings.py:764: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(w_zp_tensor, dtype=torch.int32), name=w_zp.get_name()
+tag=calib10 | variante=int8 | threads=4 | calibration=10 | taille_mo=23.9 | latence_ms=11.05 | premier_appel_s=20.8 | top1_val=0.994 | accord_fp32=1.0 | ecart_logits=0.0896 | n_val=500
+tag=threads1 | variante=fp32 | threads=1 | calibration= | taille_mo=94.3 | latence_ms=99.59 | premier_appel_s=24.7 | top1_val=0.99 | accord_fp32=1.0 | ecart_logits=0.0 | n_val=100
+/mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/_inductor/mkldnn_lowerings.py:764: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(w_zp_tensor, dtype=torch.int32), name=w_zp.get_name()
+tag=threads1 | variante=int8 | threads=1 | calibration=200 | taille_mo=23.9 | latence_ms=28.73 | premier_appel_s=5.1 | top1_val=0.99 | accord_fp32=1.0 | ecart_logits=0.089 | n_val=100

@@ -1,0 +1,5 @@
+Job 57235 sur arcadia-slurm-node-2 ; GPU : 0 ; CPU : 4
+tag=ref-synth | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=synthetic | workers= | pin_memory= | batch=64 | img_s=724.1 | img_s_min=723.5 | img_s_max=727.0 | pic_memoire_go=5.93 | compilation_s=nan | epoque_s=nan
+[ref-async] retour de l'appel : 12.7 ms ; fin réelle du pas : 86.5 ms
+[ref-maxbatch] batch maximal (fp32) : 1128
+tag=ref-raw | materiel=NVIDIA H100 NVL | arch=resnet50 | precision=fp32 | channels_last=False | compile=False | donnees=raw | workers=3 | pin_memory=True | batch=64 | img_s=716.6 | img_s_min=716.5 | img_s_max=716.7 | pic_memoire_go=5.93 | compilation_s=nan | epoque_s=18.4

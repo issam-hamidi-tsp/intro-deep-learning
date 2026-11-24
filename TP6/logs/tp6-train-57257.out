@@ -1,0 +1,4 @@
+Job 57257 sur arcadia-slurm-node-2 ; GPU : 0 ; CPU : 4
+époque 0: 12.7 s (1010 img/s), top-1 val = 0.990
+époque 1: 11.6 s (1110 img/s), top-1 val = 0.994
+Meilleur top-1 de validation : 0.994 -> best.pth

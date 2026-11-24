@@ -1,0 +1,131 @@
+[rang 0/2] starfighter-slurm-node-06-1 : NVIDIA L4
+[rang 1/2] starfighter-slurm-node-07-1 : NVIDIA L4
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Bootstrap: Using ens18:10.91.152.166<0>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO cudaDriverVersion 13020
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NCCL version 2.28.9+cuda12.9
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Comm config Blocking set to 1
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO cudaDriverVersion 13020
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Bootstrap: Using ens18:10.91.152.167<0>
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NCCL version 2.28.9+cuda12.9
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Comm config Blocking set to 1
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/IB : No device found.
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/IB : Using [RO]; OOB ens18:10.91.152.166<0>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Failed to initialize NET plugin IB
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO NET/Socket : Using [0]ens18:10.91.152.166<0>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Initialized NET plugin Socket
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Assigned NET plugin Socket to comm
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Using network Socket
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO ncclCommInitRankConfig comm 0x643fdbea30b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 6100 commId 0x8df7a2749128c39e - Init START
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/IB : No device found.
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/IB : Using [RO]; OOB ens18:10.91.152.167<0>
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Failed to initialize NET plugin IB
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO NET/Socket : Using [0]ens18:10.91.152.167<0>
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Initialized NET plugin Socket
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Assigned NET plugin Socket to comm
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Using network Socket
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO ncclCommInitRankConfig comm 0x63ff844b5ae0 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 6100 commId 0x8df7a2749128c39e - Init START
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO RAS client listening socket at ::1<28028>
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO RAS client listening socket at ::1<28028>
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Bootstrap timings total 0.002253 (create 0.000026, send 0.000312, recv 0.000852, ring 0.000387, delay 0.000000)
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Bootstrap timings total 0.006989 (create 0.000026, send 0.000071, recv 0.005090, ring 0.000359, delay 0.000000)
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-7).
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is empty, ignoring. (GPU affinity =  ; CPU affinity = 0-7).
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO comm 0x643fdbea30b0 rank 0 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 00/02 : 0 1
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 01/02 : 0 1
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] -1/-1/-1->0->1
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO P2P Chunksize set to 131072
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO comm 0x63ff844b5ae0 rank 1 nRanks 2 nNodes 2 localRanks 1 localRank 0 MNNVL 0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Trees [0] -1/-1/-1->1->0 [1] 0/-1/-1->1->-1
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO P2P Chunksize set to 131072
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+starfighter-slurm-node-06-1:55:70 [0] NCCL INFO [Proxy Service] Device 0 CPU core 1
+starfighter-slurm-node-06-1:55:71 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 3
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+starfighter-slurm-node-07-1:26:40 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+starfighter-slurm-node-07-1:26:41 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 3
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO CC Off, workFifoBytes 1048576
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO ncclCommInitRankConfig comm 0x643fdbea30b0 rank 0 nranks 2 cudaDev 0 nvmlDev 0 busId 6100 commId 0x8df7a2749128c39e - Init COMPLETE
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 2 total 0.75 (kernels 0.64, alloc 0.09, bootstrap 0.01, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO threadThresholds 8/8/64 | 16/8/64 | 512 | 512
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO ncclCommInitRankConfig comm 0x63ff844b5ae0 rank 1 nranks 2 cudaDev 0 nvmlDev 0 busId 6100 commId 0x8df7a2749128c39e - Init COMPLETE
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 2 total 0.74 (kernels 0.62, alloc 0.10, bootstrap 0.00, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+starfighter-slurm-node-06-1:55:72 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 5
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [receive] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+starfighter-slurm-node-07-1:26:42 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 3
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 00/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Channel 01/0 : 1[0] -> 0[0] [send] via NET/Socket/0
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+all-reduce de 102 Mo sur 2 processus : 880.2 ms ; débit algorithmique 0.12 Go/s ; débit par lien 0.12 Go/s
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO comm 0x643fdbea30b0 rank 0 nranks 2 cudaDev 0 busId 6100 - Destroy COMPLETE
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO comm 0x63ff844b5ae0 rank 1 nranks 2 cudaDev 0 busId 6100 - Destroy COMPLETE
+starfighter-slurm-node-07-1:26:26 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+starfighter-slurm-node-06-1:55:55 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[W1128 14:56:50.160212145 TCPStore.cpp:115] [c10d] recvVector failed on SocketImpl(fd=26, addr=[starfighter-slurm-node-07-1]:50040, remote=[starfighter-slurm-node-06-1]:27268): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x72844df7205d in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x6a905fd (0x7283b49fc5fd in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x6a92726 (0x7283b49fe726 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: c10d::TCPStore::compareSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned char, std::allocator<unsigned char> > const&) + 0x1ef (0x7283b49f91df in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0xe82702 (0x7283c4481702 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libtorch_python.so)
+frame #5: <unknown function> + 0x40fa6a (0x7283c3a0ea6a in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/lib/python3.10/site-packages/torch/lib/libtorch_python.so)
+frame #6: <unknown function> + 0x13c756 (0x58cba3fd0756 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #7: _PyObject_MakeTpCall + 0x273 (0x58cba3fc9923 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #8: <unknown function> + 0x149d70 (0x58cba3fddd70 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #9: _PyEval_EvalFrameDefault + 0x2dce (0x58cba3fc337e in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #10: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #11: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #12: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #13: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #14: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #15: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #16: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #17: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #18: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #19: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #20: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #21: _PyEval_EvalFrameDefault + 0x719 (0x58cba3fc0cc9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #22: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #23: _PyEval_EvalFrameDefault + 0x329 (0x58cba3fc08d9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #24: _PyObject_FastCallDictTstate + 0xce (0x58cba3fc8d3e in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #25: _PyObject_Call_Prepend + 0x67 (0x58cba3fdbf67 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #26: <unknown function> + 0x20dac7 (0x58cba40a1ac7 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #27: PyObject_Call + 0x20f (0x58cba3fde40f in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #28: _PyEval_EvalFrameDefault + 0x2dce (0x58cba3fc337e in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #29: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #30: _PyEval_EvalFrameDefault + 0x329 (0x58cba3fc08d9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #31: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #32: _PyEval_EvalFrameDefault + 0x2dce (0x58cba3fc337e in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #33: _PyFunction_Vectorcall + 0x6c (0x58cba3fd0c2c in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #34: _PyEval_EvalFrameDefault + 0x329 (0x58cba3fc08d9 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #35: <unknown function> + 0x1d34fc (0x58cba40674fc in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #36: PyEval_EvalCode + 0x85 (0x58cba4067445 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #37: <unknown function> + 0x2049ca (0x58cba40989ca in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #38: <unknown function> + 0x1ff475 (0x58cba4093475 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #39: <unknown function> + 0x978ae (0x58cba3f2b8ae in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #40: _PyRun_SimpleFileObject + 0x1bb (0x58cba408dc2b in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #41: _PyRun_AnyFileObject + 0x44 (0x58cba408d5b4 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #42: Py_RunMain + 0x37a (0x58cba408a9ca in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #43: Py_BytesMain + 0x37 (0x58cba405a7c7 in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+frame #44: <unknown function> + 0x2a601 (0x72848e02a601 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+frame #45: __libc_start_main + 0x88 (0x72848e02a718 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+frame #46: <unknown function> + 0x1c668e (0x58cba405a68e in /mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python3.10)
+
+W1128 14:56:50.037000 15 site-packages/torch/distributed/elastic/rendezvous/dynamic_rendezvous.py:1293] The node 'starfighter-slurm-node-07-1_15_0' has failed to shutdown the rendezvous '57268-27268' due to an error of type RendezvousConnectionError.
