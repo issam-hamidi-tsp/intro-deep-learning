@@ -1,0 +1,6 @@
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'h', 'label_frac': 1.0, 'knn': 0.7788, 'probe': 0.8054}
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'h', 'label_frac': 0.1, 'knn': 0.73, 'probe': 0.7731}
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'h', 'label_frac': 0.01, 'knn': 0.6811, 'probe': 0.6733}
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'z', 'label_frac': 1.0, 'knn': 0.7654, 'probe': 0.7594}
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'z', 'label_frac': 0.1, 'knn': 0.7347, 'probe': 0.7452}
+{'tag': 'e30', 'kind': 'simclr', 'ckpt_epoch': 30, 'space': 'z', 'label_frac': 0.01, 'knn': 0.6904, 'probe': 0.6619}
