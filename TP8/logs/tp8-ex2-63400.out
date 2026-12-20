@@ -1,0 +1,14 @@
+{'tag': 'pop', 'model': 'pop', 'split': 'llo', 'R@10': 0.0353, 'NDCG@10': 0.0173, 'R@20': 0.0636, 'NDCG@20': 0.0244, 'HR@10_s100': 0.4363, 'avg_pop': 0.4163, 'coverage': 0.0534, 'pct_popular': 1.0, 'dGAP_N': 2.8355, 'dGAP_D': 1.6637, 'dGAP_B': 1.0338, 'R@20_tail': 0.0}
+0.5 s
+pop-nofilter {'R@10': 0.0164, 'NDCG@10': 0.0085, 'R@20': 0.0363, 'NDCG@20': 0.0135}
+0.2 s
+const {'R@10': 0.0, 'NDCG@10': 0.0, 'R@20': 0.0, 'NDCG@20': 0.0}
+0.1 s
+const-optimistic {'R@10': 1.0, 'NDCG@10': 1.0, 'R@20': 1.0, 'NDCG@20': 1.0}
+0.1 s
+EASE λ = 100 : NDCG@10 val 0.0478
+EASE λ = 300 : NDCG@10 val 0.0492
+EASE λ = 1000 : NDCG@10 val 0.0471
+EASE λ = 3000 : NDCG@10 val 0.0442
+{'tag': 'ease', 'model': 'ease', 'split': 'llo', 'lambda': 300, 'R@10': 0.0972, 'NDCG@10': 0.0476, 'R@20': 0.1642, 'NDCG@20': 0.0644, 'HR@10_s100': 0.6882, 'avg_pop': 0.2314, 'coverage': 0.3748, 'pct_popular': 0.9539, 'dGAP_N': 0.5938, 'dGAP_D': 0.504, 'dGAP_B': 0.3558, 'R@20_tail': 0.0383}
+1.5 s
