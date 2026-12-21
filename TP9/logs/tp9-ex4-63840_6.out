@@ -1,0 +1,14 @@
+tcn | pli 1 | 175,002 paramètres | cuda | 19176 h d'entraînement
+champ réceptif : 509 pas
+pas   200 | entraînement 0.1172 | validation 0.1087  *
+pas   400 | entraînement 0.1180 | validation 0.0953  *
+pas   600 | entraînement 0.0993 | validation 0.0894  *
+pas   800 | entraînement 0.1032 | validation 0.0891  *
+pas  1000 | entraînement 0.1004 | validation 0.0849  *
+pas  1200 | entraînement 0.0967 | validation 0.0836  *
+pas  1400 | entraînement 0.0951 | validation 0.0835  *
+pas  1600 | entraînement 0.1030 | validation 0.0828  *
+pas  1800 | entraînement 0.0946 | validation 0.0812  *
+pas  2000 | entraînement 0.0909 | validation 0.0808  *
+./work/preds/tcn_fold1.pt : (8988, 24, 9), croisements 0.51 %
+{'model': 'tcn', 'fold': 1, 'seed': 0, 'n_params': 175002, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.0808, 'train_s': 16.3, 'device': 'NVIDIA H100 NVL'}

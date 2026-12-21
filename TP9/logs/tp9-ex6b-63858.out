@@ -1,0 +1,12 @@
+chronos-2-ctx2048    coût   168.7 s  CRPS 0.0494
+chronos-2-small      coût    12.7 s  CRPS 0.0550
+chronos-2-synth      coût    32.0 s  CRPS 0.0581
+chronos-2-xl         coût    33.1 s  CRPS 0.0529
+chronos-2            coût    32.0 s  CRPS 0.0514
+dlinear              coût    13.3 s  CRPS 0.0633
+lstm                 coût    74.8 s  CRPS 0.0697
+patchtst             coût    36.6 s  CRPS 0.0580
+snaive168            coût     0.1 s  CRPS 0.0819
+snaive24             coût     0.1 s  CRPS 0.0707
+tcn                  coût    45.3 s  CRPS 0.0646
+figs/cout_crps.png

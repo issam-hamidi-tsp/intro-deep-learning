@@ -1,0 +1,11 @@
+26304 heures (2012-01-01 00:00 -> 2014-12-31 23:00), 321 clients
+consommation moyenne par client (kW) : min 2.46, médiane 147.5, max 50133, rapport max/min 20384
+2012-03-25 01 h : 0.20 x la moyenne (00 h : 0.56, 02 h : 0.63)
+2013-03-31 01 h : 0.19 x la moyenne (00 h : 0.56, 02 h : 0.64)
+2014-03-30 01 h : 0.16 x la moyenne (00 h : 0.52, 02 h : 0.60)
+2012-10-28 01 h : 1.07 x la moyenne (00 h : 0.86, 02 h : 0.59)
+2013-10-27 01 h : 1.05 x la moyenne (00 h : 0.84, 02 h : 0.58)
+2014-10-26 01 h : 1.12 x la moyenne (00 h : 0.89, 02 h : 0.62)
+clients avec plus de 1 % d'heures à zéro : 8 ; plus de 10 % : 6
+dernière heure non nulle de ces clients : ['2012-09-23 05:00', '2014-12-18 12:00', '2014-12-31 23:00', '2014-12-31 23:00', '2014-12-31 23:00'] ...
+figures : figs/clients.png, figs/semaine_type.png, figs/changement_heure.png

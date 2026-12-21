@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 10410.79it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cpu, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small-cpu_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 32.1 s pour 8988 fenêtres (3.6 s / 1 000)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3868.59it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 4.6 s pour 8988 fenêtres (0.5 s / 1 000)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3957.22it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold2.pt : (8988, 24, 9), croisements 0.11 %
+inférence : 4.0 s pour 8988 fenêtres (0.4 s / 1 000)
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 3774.51it/s]
+autogluon/chronos-2-small : 27,934,624 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-small_fold3.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 4.2 s pour 8988 fenêtres (0.5 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:   5%|▌         | 9/170 [00:00<00:02, 68.24it/s]Loading weights:   9%|▉         | 16/170 [00:00<00:03, 46.19it/s]Loading weights:  13%|█▎        | 22/170 [00:00<00:02, 49.87it/s]Loading weights:  16%|█▋        | 28/170 [00:00<00:03, 39.32it/s]Loading weights:  21%|██        | 35/170 [00:00<00:02, 45.20it/s]Loading weights:  24%|██▎       | 40/170 [00:00<00:03, 36.37it/s]Loading weights:  28%|██▊       | 48/170 [00:01<00:02, 42.55it/s]Loading weights:  31%|███       | 53/170 [00:01<00:03, 38.55it/s]Loading weights:  35%|███▌      | 60/170 [00:01<00:02, 44.28it/s]Loading weights:  38%|███▊      | 65/170 [00:01<00:02, 36.04it/s]Loading weights:  43%|████▎     | 73/170 [00:01<00:02, 44.30it/s]Loading weights:  46%|████▋     | 79/170 [00:01<00:02, 38.23it/s]Loading weights:  50%|█████     | 85/170 [00:02<00:01, 42.66it/s]Loading weights:  53%|█████▎    | 90/170 [00:02<00:01, 40.49it/s]Loading weights:  56%|█████▌    | 95/170 [00:02<00:01, 39.02it/s]Loading weights:  59%|█████▉    | 101/170 [00:02<00:01, 42.70it/s]Loading weights:  62%|██████▏   | 106/170 [00:02<00:01, 37.59it/s]Loading weights:  66%|██████▋   | 113/170 [00:02<00:01, 43.25it/s]Loading weights:  69%|██████▉   | 118/170 [00:02<00:01, 36.82it/s]Loading weights:  73%|███████▎  | 124/170 [00:02<00:01, 41.68it/s]Loading weights:  76%|███████▌  | 129/170 [00:03<00:01, 39.82it/s]Loading weights:  79%|███████▉  | 134/170 [00:03<00:00, 38.56it/s]Loading weights:  82%|████████▏ | 139/170 [00:03<00:00, 38.86it/s]Loading weights:  85%|████████▍ | 144/170 [00:03<00:00, 37.67it/s]Loading weights:  89%|████████▉ | 151/170 [00:03<00:00, 44.09it/s]Loading weights:  92%|█████████▏| 156/170 [00:03<00:00, 36.72it/s]Loading weights:  97%|█████████▋| 165/170 [00:04<00:00, 42.19it/s]Loading weights: 100%|██████████| 170/170 [00:04<00:00, 41.81it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold1.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 10.7 s pour 8988 fenêtres (1.2 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2484.67it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold2.pt : (8988, 24, 9), croisements 0.13 %
+inférence : 10.6 s pour 8988 fenêtres (1.2 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2538.00it/s]
+amazon/chronos-2 : 119,477,664 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+./work/preds/chronos-2_fold3.pt : (8988, 24, 9), croisements 0.17 %
+inférence : 10.7 s pour 8988 fenêtres (1.2 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:   6%|▌         | 10/170 [00:00<00:02, 78.04it/s]Loading weights:  11%|█         | 18/170 [00:00<00:03, 46.60it/s]Loading weights:  15%|█▍        | 25/170 [00:00<00:03, 44.20it/s]Loading weights:  18%|█▊        | 30/170 [00:00<00:03, 41.01it/s]Loading weights:  21%|██        | 35/170 [00:00<00:03, 40.40it/s]Loading weights:  24%|██▎       | 40/170 [00:00<00:03, 39.01it/s]Loading weights:  28%|██▊       | 47/170 [00:01<00:02, 45.10it/s]Loading weights:  31%|███       | 52/170 [00:01<00:03, 36.59it/s]Loading weights:  35%|███▍      | 59/170 [00:01<00:02, 43.50it/s]Loading weights:  38%|███▊      | 64/170 [00:01<00:02, 41.19it/s]Loading weights:  41%|████      | 69/170 [00:01<00:02, 39.18it/s]Loading weights:  44%|████▍     | 75/170 [00:01<00:02, 42.51it/s]Loading weights:  47%|████▋     | 80/170 [00:01<00:02, 37.87it/s]Loading weights:  51%|█████     | 87/170 [00:02<00:01, 43.36it/s]Loading weights:  54%|█████▍    | 92/170 [00:02<00:02, 37.00it/s]Loading weights:  58%|█████▊    | 98/170 [00:02<00:01, 41.99it/s]Loading weights:  61%|██████    | 103/170 [00:02<00:01, 38.67it/s]Loading weights:  64%|██████▎   | 108/170 [00:02<00:01, 38.98it/s]Loading weights:  66%|██████▋   | 113/170 [00:02<00:01, 40.38it/s]Loading weights:  69%|██████▉   | 118/170 [00:02<00:01, 35.83it/s]Loading weights:  74%|███████▍  | 126/170 [00:03<00:01, 43.67it/s]Loading weights:  77%|███████▋  | 131/170 [00:03<00:01, 36.20it/s]Loading weights:  82%|████████▏ | 139/170 [00:03<00:00, 43.81it/s]Loading weights:  85%|████████▍ | 144/170 [00:03<00:00, 36.64it/s]Loading weights:  89%|████████▉ | 152/170 [00:03<00:00, 44.13it/s]Loading weights:  92%|█████████▏| 157/170 [00:03<00:00, 38.56it/s]Loading weights:  96%|█████████▋| 164/170 [00:03<00:00, 45.23it/s]Loading weights: 100%|██████████| 170/170 [00:04<00:00, 41.86it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold1.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 10.7 s pour 8988 fenêtres (1.2 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2540.22it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold2.pt : (8988, 24, 9), croisements 0.10 %
+inférence : 10.6 s pour 8988 fenêtres (1.2 s / 1 000)
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2447.51it/s]
+autogluon/chronos-2-synth : 118,985,888 paramètres, cuda, quantiles du modèle [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+./work/preds/chronos-2-synth_fold3.pt : (8988, 24, 9), croisements 0.18 %
+inférence : 10.7 s pour 8988 fenêtres (1.2 s / 1 000)

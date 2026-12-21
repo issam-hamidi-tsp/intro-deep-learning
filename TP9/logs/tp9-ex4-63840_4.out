@@ -1,0 +1,13 @@
+lstm | pli 2 | 385,370 paramètres | cuda | 22032 h d'entraînement
+pas   200 | entraînement 0.1229 | validation 0.1326  *
+pas   400 | entraînement 0.1150 | validation 0.1264  *
+pas   600 | entraînement 0.1131 | validation 0.1198  *
+pas   800 | entraînement 0.1073 | validation 0.1188  *
+pas  1000 | entraînement 0.1085 | validation 0.1214
+pas  1200 | entraînement 0.1023 | validation 0.1173  *
+pas  1400 | entraînement 0.1039 | validation 0.1119  *
+pas  1600 | entraînement 0.1103 | validation 0.1137
+pas  1800 | entraînement 0.1105 | validation 0.1125
+pas  2000 | entraînement 0.1069 | validation 0.1097  *
+./work/preds/lstm_fold2.pt : (8988, 24, 9), croisements 3.45 %
+{'model': 'lstm', 'fold': 2, 'seed': 0, 'n_params': 385370, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.10968, 'train_s': 25.0, 'device': 'NVIDIA H100 NVL'}

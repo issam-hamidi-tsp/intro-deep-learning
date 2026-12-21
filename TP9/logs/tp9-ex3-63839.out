@@ -1,0 +1,19 @@
+./work/preds/naive_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/naive_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/naive_fold3.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold3.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold3.pt : (8988, 24, 9), croisements 0.00 %
+pli 1 naive                        MASE 3.057  CRPS 0.2541  couverture 80 % : 76.6 %  largeur 0.798
+pli 1 snaive168                    MASE 1.101  CRPS 0.0905  couverture 80 % : 73.0 %  largeur 0.207
+pli 1 snaive24                     MASE 0.919  CRPS 0.0639  couverture 80 % : 77.8 %  largeur 0.191
+pli 2 naive                        MASE 3.742  CRPS 0.2803  couverture 80 % : 80.6 %  largeur 1.086
+pli 2 snaive168                    MASE 1.300  CRPS 0.0784  couverture 80 % : 79.2 %  largeur 0.366
+pli 2 snaive24                     MASE 0.992  CRPS 0.0590  couverture 80 % : 82.1 %  largeur 0.235
+pli 3 naive                        MASE 3.419  CRPS 0.2339  couverture 80 % : 70.7 %  largeur 0.891
+pli 3 snaive168                    MASE 1.163  CRPS 0.0768  couverture 80 % : 76.5 %  largeur 0.338
+pli 3 snaive24                     MASE 1.265  CRPS 0.0891  couverture 80 % : 75.3 %  largeur 0.275
+results.csv : 9 lignes

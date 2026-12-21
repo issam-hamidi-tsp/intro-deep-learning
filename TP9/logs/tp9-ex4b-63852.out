@@ -1,0 +1,39 @@
+dlinear-ref | pli 1 | 145,586 paramètres | cuda | 19176 h d'entraînement
+pas   200 | entraînement 0.0904 | validation 0.0861  *
+pas   400 | entraînement 0.0999 | validation 0.0811  *
+pas   600 | entraînement 0.0845 | validation 0.0794  *
+pas   800 | entraînement 0.0870 | validation 0.0788  *
+pas  1000 | entraînement 0.0897 | validation 0.0780  *
+pas  1200 | entraînement 0.0863 | validation 0.0771  *
+pas  1400 | entraînement 0.0836 | validation 0.0778
+pas  1600 | entraînement 0.0937 | validation 0.0771
+pas  1800 | entraînement 0.0852 | validation 0.0777
+pas  2000 | entraînement 0.0831 | validation 0.0766  *
+./work/preds/dlinear-ref_fold1.pt : (8988, 24, 9), croisements 8.10 %
+{'model': 'dlinear-ref', 'fold': 1, 'seed': 0, 'n_params': 145586, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.07662, 'train_s': 5.1, 'device': 'NVIDIA L4'}
+dlinear-leakscaler | pli 1 | 145,586 paramètres | cuda | 19176 h d'entraînement
+pas   200 | entraînement 0.0915 | validation 0.0869  *
+pas   400 | entraînement 0.1008 | validation 0.0819  *
+pas   600 | entraînement 0.0855 | validation 0.0802  *
+pas   800 | entraînement 0.0877 | validation 0.0795  *
+pas  1000 | entraînement 0.0909 | validation 0.0787  *
+pas  1200 | entraînement 0.0864 | validation 0.0778  *
+pas  1400 | entraînement 0.0847 | validation 0.0785
+pas  1600 | entraînement 0.0947 | validation 0.0779
+pas  1800 | entraînement 0.0862 | validation 0.0786
+pas  2000 | entraînement 0.0839 | validation 0.0773  *
+./work/preds/dlinear-leakscaler_fold1.pt : (8988, 24, 9), croisements 7.72 %
+{'model': 'dlinear-leakscaler', 'fold': 1, 'seed': 0, 'n_params': 145586, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.07733, 'train_s': 4.4, 'device': 'NVIDIA L4'}
+dlinear-leakwindows | pli 1 | 145,586 paramètres | cuda | 19176 h d'entraînement
+pas   200 | entraînement 0.0890 | validation 0.0859  *
+pas   400 | entraînement 0.0930 | validation 0.0815  *
+pas   600 | entraînement 0.0918 | validation 0.0799  *
+pas   800 | entraînement 0.0899 | validation 0.0782  *
+pas  1000 | entraînement 0.0927 | validation 0.0780  *
+pas  1200 | entraînement 0.0871 | validation 0.0780
+pas  1400 | entraînement 0.0795 | validation 0.0774  *
+pas  1600 | entraînement 0.0860 | validation 0.0777
+pas  1800 | entraînement 0.0844 | validation 0.0773  *
+pas  2000 | entraînement 0.0853 | validation 0.0773  *
+./work/preds/dlinear-leakwindows_fold1.pt : (8988, 24, 9), croisements 6.20 %
+{'model': 'dlinear-leakwindows', 'fold': 1, 'seed': 0, 'n_params': 145586, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.0773, 'train_s': 4.3, 'device': 'NVIDIA L4'}

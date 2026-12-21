@@ -1,0 +1,14 @@
+python       3.10.21
+torch        2.11.0+cu128 | CUDA 12.8
+numpy        2.2.6
+pandas       2.3.3
+matplotlib   3.10.9
+tensorboard  2.20.0
+transformers 5.20.2
+chronos      2.3.2
+GPU          NVIDIA L4 | 23.7 Go
+CPU du job   4 | OMP_NUM_THREADS = 4
+données      OK (/mnt/hdd/homes/jromero/tp9/electricity_hourly.npz)
+cache HF     /mnt/hdd/homes/jromero/tp9/hf_hub | hors ligne : 1
+Loading weights:   0%|          | 0/92 [00:00<?, ?it/s]Loading weights: 100%|██████████| 92/92 [00:00<00:00, 8369.69it/s]
+Chronos-2-small : quantiles (1, 24, 3), MAE de la médiane 0.017 (amplitude 1), 20 ms sur CPU

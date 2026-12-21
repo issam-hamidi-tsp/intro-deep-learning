@@ -1,0 +1,13 @@
+patchtst | pli 2 | 1,538,650 paramètres | cuda | 22032 h d'entraînement
+pas   200 | entraînement 0.0938 | validation 0.0965  *
+pas   400 | entraînement 0.0903 | validation 0.0925  *
+pas   600 | entraînement 0.0888 | validation 0.0923  *
+pas   800 | entraînement 0.0868 | validation 0.0909  *
+pas  1000 | entraînement 0.0854 | validation 0.0907  *
+pas  1200 | entraînement 0.0839 | validation 0.0909
+pas  1400 | entraînement 0.0849 | validation 0.0889  *
+pas  1600 | entraînement 0.0912 | validation 0.0889
+pas  1800 | entraînement 0.0946 | validation 0.0898
+pas  2000 | entraînement 0.0903 | validation 0.0892
+./work/preds/patchtst_fold2.pt : (8988, 24, 9), croisements 5.88 %
+{'model': 'patchtst', 'fold': 2, 'seed': 0, 'n_params': 1538650, 'steps': 2000, 'best_step': 1400, 'val_pinball': 0.08891, 'train_s': 11.8, 'device': 'NVIDIA H100 NVL'}

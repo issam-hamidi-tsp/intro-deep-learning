@@ -1,0 +1,13 @@
+dlinear | pli 1 | 145,586 paramètres | cuda | 19176 h d'entraînement
+pas   200 | entraînement 0.0904 | validation 0.0861  *
+pas   400 | entraînement 0.0999 | validation 0.0811  *
+pas   600 | entraînement 0.0846 | validation 0.0795  *
+pas   800 | entraînement 0.0870 | validation 0.0789  *
+pas  1000 | entraînement 0.0897 | validation 0.0780  *
+pas  1200 | entraînement 0.0863 | validation 0.0771  *
+pas  1400 | entraînement 0.0836 | validation 0.0778
+pas  1600 | entraînement 0.0937 | validation 0.0772
+pas  1800 | entraînement 0.0852 | validation 0.0778
+pas  2000 | entraînement 0.0831 | validation 0.0767  *
+./work/preds/dlinear_fold1.pt : (8988, 24, 9), croisements 8.31 %
+{'model': 'dlinear', 'fold': 1, 'seed': 0, 'n_params': 145586, 'steps': 2000, 'best_step': 2000, 'val_pinball': 0.07666, 'train_s': 5.9, 'device': 'NVIDIA H100 NVL'}

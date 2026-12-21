@@ -1,0 +1,44 @@
+./work/preds/naive_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold1.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/naive_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold2.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/naive_fold3.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive24_fold3.pt : (8988, 24, 9), croisements 0.00 %
+./work/preds/snaive168_fold3.pt : (8988, 24, 9), croisements 0.00 %
+pli 1 chronos-2-small-cpu          MASE 0.731  CRPS 0.0516  couverture 80 % : 76.2 %  largeur 0.185
+pli 1 chronos-2-small              MASE 0.731  CRPS 0.0516  couverture 80 % : 76.2 %  largeur 0.185
+pli 1 chronos-2-synth              MASE 0.802  CRPS 0.0576  couverture 80 % : 75.0 %  largeur 0.205
+pli 1 chronos-2                    MASE 0.716  CRPS 0.0507  couverture 80 % : 77.5 %  largeur 0.182
+pli 1 dlinear-leakscaler           MASE 0.817  CRPS 0.0604  couverture 80 % : 77.9 %  largeur 0.264
+pli 1 dlinear-leakwindows          MASE 0.813  CRPS 0.0607  couverture 80 % : 79.9 %  largeur 0.302
+pli 1 dlinear-ref                  MASE 0.816  CRPS 0.0603  couverture 80 % : 77.5 %  largeur 0.258
+pli 1 dlinear                      MASE 0.816  CRPS 0.0604  couverture 80 % : 77.6 %  largeur 0.261
+pli 1 lstm                         MASE 0.963  CRPS 0.0691  couverture 80 % : 80.5 %  largeur 0.292
+pli 1 naive                        MASE 3.057  CRPS 0.2541  couverture 80 % : 76.6 %  largeur 0.798
+pli 1 patchtst                     MASE 0.789  CRPS 0.0572  couverture 80 % : 78.6 %  largeur 0.207
+pli 1 snaive168                    MASE 1.101  CRPS 0.0905  couverture 80 % : 73.0 %  largeur 0.207
+pli 1 snaive24                     MASE 0.919  CRPS 0.0639  couverture 80 % : 77.8 %  largeur 0.191
+pli 1 tcn                          MASE 0.864  CRPS 0.0633  couverture 80 % : 80.4 %  largeur 0.256
+pli 2 chronos-2-small              MASE 0.798  CRPS 0.0490  couverture 80 % : 76.0 %  largeur 0.169
+pli 2 chronos-2-synth              MASE 0.841  CRPS 0.0519  couverture 80 % : 76.2 %  largeur 0.197
+pli 2 chronos-2                    MASE 0.758  CRPS 0.0460  couverture 80 % : 78.1 %  largeur 0.168
+pli 2 dlinear                      MASE 0.892  CRPS 0.0568  couverture 80 % : 78.4 %  largeur 0.340
+pli 2 lstm                         MASE 1.046  CRPS 0.0645  couverture 80 % : 74.5 %  largeur 0.241
+pli 2 naive                        MASE 3.742  CRPS 0.2803  couverture 80 % : 80.6 %  largeur 1.086
+pli 2 patchtst                     MASE 0.855  CRPS 0.0509  couverture 80 % : 74.8 %  largeur 0.182
+pli 2 snaive168                    MASE 1.300  CRPS 0.0784  couverture 80 % : 79.2 %  largeur 0.366
+pli 2 snaive24                     MASE 0.992  CRPS 0.0590  couverture 80 % : 82.1 %  largeur 0.235
+pli 2 tcn                          MASE 0.938  CRPS 0.0576  couverture 80 % : 80.4 %  largeur 0.266
+pli 3 chronos-2-small              MASE 0.987  CRPS 0.0644  couverture 80 % : 72.2 %  largeur 0.168
+pli 3 chronos-2-synth              MASE 1.011  CRPS 0.0647  couverture 80 % : 72.1 %  largeur 0.178
+pli 3 chronos-2                    MASE 0.878  CRPS 0.0574  couverture 80 % : 74.7 %  largeur 0.160
+pli 3 dlinear                      MASE 1.055  CRPS 0.0727  couverture 80 % : 75.7 %  largeur 0.270
+pli 3 lstm                         MASE 1.179  CRPS 0.0754  couverture 80 % : 73.7 %  largeur 0.243
+pli 3 naive                        MASE 3.419  CRPS 0.2339  couverture 80 % : 70.7 %  largeur 0.891
+pli 3 patchtst                     MASE 0.999  CRPS 0.0658  couverture 80 % : 78.8 %  largeur 0.214
+pli 3 snaive168                    MASE 1.163  CRPS 0.0768  couverture 80 % : 76.5 %  largeur 0.338
+pli 3 snaive24                     MASE 1.265  CRPS 0.0891  couverture 80 % : 75.3 %  largeur 0.275
+pli 3 tcn                          MASE 1.095  CRPS 0.0728  couverture 80 % : 75.2 %  largeur 0.223
+results.csv : 34 lignes

@@ -1,0 +1,35 @@
+série : 26304 h x 321 clients (2012-01-01 00:00 -> 2014-12-31 23:00), L = 336, H = 24
+pli 1 : entraînement 2012-01-01 00:00 -> 2014-03-09 23:00 (19176 h), validation -> 2014-04-06 23:00, test -> 2014-05-04 23:00 | 8988 fenêtres de validation, 8988 de test | sha 079a44a0eed12fb4
+pli 2 : entraînement 2012-01-01 00:00 -> 2014-07-06 23:00 (22032 h), validation -> 2014-08-03 23:00, test -> 2014-08-31 23:00 | 8988 fenêtres de validation, 8988 de test | sha 7a9a691a76f9b503
+pli 3 : entraînement 2012-01-01 00:00 -> 2014-11-02 23:00 (24888 h), validation -> 2014-11-30 23:00, test -> 2014-12-28 23:00 | 8988 fenêtres de validation, 8988 de test | sha 50c49821067a0891
+--- pli 1
+OK   blocs dans l'ordre, validation de 28 jours
+OK   scaler insensible à la validation et au test
+OK   scaler du fichier = scaler recalculé
+OK   contexte = y[t-L:t] et cible = y[t:t+H]
+OK   cibles de test dans le bloc de test
+OK   origines à 00 h
+OK   cibles de validation dans le bloc de validation
+OK   fenêtres d'entraînement dans [0, train_end)
+OK   empreinte des fenêtres inchangée
+--- pli 2
+OK   blocs dans l'ordre, validation de 28 jours
+OK   scaler insensible à la validation et au test
+OK   scaler du fichier = scaler recalculé
+OK   contexte = y[t-L:t] et cible = y[t:t+H]
+OK   cibles de test dans le bloc de test
+OK   origines à 00 h
+OK   cibles de validation dans le bloc de validation
+OK   fenêtres d'entraînement dans [0, train_end)
+OK   empreinte des fenêtres inchangée
+--- pli 3
+OK   blocs dans l'ordre, validation de 28 jours
+OK   scaler insensible à la validation et au test
+OK   scaler du fichier = scaler recalculé
+OK   contexte = y[t-L:t] et cible = y[t:t+H]
+OK   cibles de test dans le bloc de test
+OK   origines à 00 h
+OK   cibles de validation dans le bloc de validation
+OK   fenêtres d'entraînement dans [0, train_end)
+OK   empreinte des fenêtres inchangée
+TOUS LES TESTS PASSENT
