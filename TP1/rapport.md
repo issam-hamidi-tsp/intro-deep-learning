@@ -1,3 +1,4 @@
+
 # TP1 — Premiers pas en Deep Learning
 
 ## 1. Utilisation de SLURM
@@ -6,7 +7,7 @@
 
 Après connexion au nœud de calcul via `srun`, on exécute `nvidia-smi` :
 
-![nvidia-smi](nvidia-smi.png)
+![nvidia-smi](captures/nvidia-smi.png)
 
 Le GPU alloué est un **NVIDIA L4** avec 23 034 MiB de VRAM (Driver 595.84, CUDA 13.2).
 
@@ -18,7 +19,7 @@ On liste les jobs avec `squeue -u $USER` pour récupérer le JobID, puis on annu
 scancel 1723
 ```
 
-![squeue et scancel](scancel.png)
+![squeue et scancel](captures/scancel.png)
 
 ### Script sbatch
 
@@ -26,7 +27,7 @@ Le script [hello.sh](hello.sh) soumis avec `sbatch hello.sh` (Job 1763).
 
 Le fichier de log généré : `logs/hello-slurm-1763.out`
 
-![Soumission sbatch et contenu du log](sbatch.png)
+![Soumission sbatch et contenu du log](captures/sbatch.png)
 
 ### Analyse avec sacct
 
@@ -34,7 +35,7 @@ Le fichier de log généré : `logs/hello-slurm-1763.out`
 sacct -j 1763 --format=JobID,State,Elapsed,MaxRSS,ReqMem,ReqCPUS
 ```
 
-![sacct](sacct.png)
+![sacct](captures/sacct.png)
 
 - **ReqMem** : la mémoire qu'on a demandée lors de la soumission (ici 8G). C'est une réservation.
 - **MaxRSS** : la mémoire réellement utilisée au pic d'exécution (ici 17.5M). Le job n'a donc consommé qu'une infime fraction de ce qui était réservé.
@@ -51,7 +52,7 @@ Pour vérifier la version exacte et le chemin du binaire dans l'environnement ac
 python --version && which python
 ```
 
-![Version de Python](version_python.png)
+![Version de Python](captures/version_python.png)
 
 - Version : Python 3.10.21
 - Chemin : `/mnt/hdd/homes/ihamidi/miniforge3/envs/deeplearning/bin/python`
@@ -60,7 +61,7 @@ Le binaire pointe bien vers l'env `deeplearning`, c'est bon.
 
 ### Vérification PyTorch + CUDA
 
-![check_gpu.py](check_gpu.png)
+![check_gpu.py](captures/check_gpu.png)
 
 ```
 PyTorch version: 2.13.0
@@ -87,7 +88,7 @@ Le fichier [environment.yml](environment.yml) est versionné dans le dépôt.
 tensorboard --version
 ```
 
-![Version de TensorBoard](tensorboard_version.png)
+![Version de TensorBoard](captures/tensorboard_version.png)
 
 Version installée : 2.20.0
 
@@ -99,7 +100,7 @@ Version installée : 2.20.0
 
 MLP avec 3 neurones en entrée, 4 en couche cachée, 2 en sortie :
 
-![Schéma du MLP](mlp_schema.png)
+![Schéma du MLP](captures/mlp_schema.png)
 
 Nombre de paramètres :
 
@@ -109,6 +110,7 @@ Nombre de paramètres :
 ### Équations et dimensions du forward pass
 
 $$H = \text{ReLU}(X \cdot W_1^T + b_1)$$
+
 $$Y = H \cdot W_2^T + b_2$$
 
 ```
@@ -125,7 +127,7 @@ Y  : (N, 2)
 
 $f(x, y, z) = x / y + z$, avec $q = x / y$.
 
-![Graphe de calcul](graphe_calcul.png)
+![Graphe de calcul](captures/graphe_calcul.png)
 
 **Forward pass** avec $x=2, y=4, z=0$ :
 
@@ -151,9 +153,11 @@ La valeur est bien passée de 0.5 à -0.576, la descente de gradient a fonctionn
 ### Questions de réflexion
 
 **Pourquoi la règle de la chaîne ?**
+
 Un réseau profond est une composition de fonctions imbriquées. On ne peut pas calculer directement le gradient de la loss par rapport à un poids d'une couche profonde sans passer par toutes les couches intermédiaires. La règle de la chaîne permet de faire ça en décomposant le calcul de couche en couche.
 
 **Pourquoi les mini-batchs ?**
+
 Utiliser un seul exemple à la fois donne un gradient très bruité et l'entraînement devient instable. Utiliser tout le dataset d'un coup est souvent impossible en mémoire et lent. Un mini-batch (ex: 32 exemples) est un bon compromis : gradient plus stable qu'un exemple seul, et bien plus rapide qu'un full-batch.
 
 ### Association sortie / perte
@@ -184,7 +188,7 @@ On ne met pas de Softmax en sortie car `nn.CrossEntropyLoss` l'intègre déjà e
 
 `optimizer.zero_grad()` remet les gradients à zéro avant chaque batch — sans ça ils s'accumulent. `loss.backward()` calcule les gradients par rétropropagation.
 
-![Sortie de l'entraînement](train_output.png)
+![Sortie de l'entraînement](captures/train_output.png)
 
 L'entraînement tourne sur CPU (CUDA non disponible). La loss descend de 2.08 à 1.95 et l'accuracy monte à ~43% sur le train en 10 époques.
 
@@ -206,7 +210,7 @@ On inclut la date, l'heure et les hyperparamètres dans le nom du dossier de log
 
 ### Visualisation
 
-![Loss/train_step](tb_loss_train_step.png)
+![Loss/train_step](captures/tb_loss_train_step.png)
 
 La courbe `Loss/train_step` est très bruitée parce qu'elle est calculée sur un seul batch de 32 images. `Loss/train` est une moyenne sur toute l'époque — elle est donc bien plus lisse. Un smoothing autour de 0.6 permet de voir la tendance de `train_step` sans trop l'écraser.
 
@@ -218,11 +222,11 @@ La courbe `Loss/train_step` est très bruitée parce qu'elle est calculée sur u
 | 2 | 1e-3 | 32 | 50.7% | 50.6% | Meilleur run |
 | 3 | 1e-1 | 128 | 9.6% | 10.0% | Loss = NaN, LR trop élevé |
 
-![Accuracy/val](tb_accuracy_val.png)
+![Accuracy/val](captures/tb_accuracy_val.png)
 
-![Loss/train](tb_loss_train.png)
+![Loss/train](captures/tb_loss_train.png)
 
-![Loss/val](tb_loss_val.png)
+![Loss/val](captures/tb_loss_val.png)
 
 Le run 2 (LR=1e-3) est le meilleur. Le run 3 diverge complètement dès le départ : LR=0.1 est trop grand, les gradients explosent et la loss devient NaN.
 
